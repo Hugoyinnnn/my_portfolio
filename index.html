@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">My Portfolio</a>
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-bg">
+        <span class="hero-glow hero-glow-1"></span>
+        <span class="hero-glow hero-glow-2"></span>
+        <span class="hero-glow hero-glow-3"></span>
+      </div>
+      <div class="container hero-content reveal">
+        <div class="hero-title">
+          <h1>Hi, I'm Hugo, a software engineering student graduating soon.</h1>
+          <p>I'm passionate about software development and eager to kickstart my career.</p>
+          <a href="#projects" class="button">View Projects</a>
+        </div>
+        <div class="hero-main">
+          <div class="hero-photo">
+            <img src="images/ME_HUGO.png" alt="Hugo profile photo">
+          </div>
+          <div class="hero-right">
+            <h2>Skill Radar</h2>
+            <div class="radar-chart">
+              <svg viewBox="0 0 320 320" class="radar-svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="radarGradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+                  <stop offset="100%" stop-color="#f472b6" stop-opacity="0.8" />
+                </linearGradient>
+              </defs>
+              <g transform="translate(160,160)">
+                <polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45" fill="none" stroke="rgba(148,163,184,0.35)" stroke-width="1" />
+                <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="none" stroke="rgba(148,163,184,0.25)" stroke-width="1" />
+                <polygon points="0,-54 46,-27 46,27 0,54 -46,27 -46,-27" fill="none" stroke="rgba(148,163,184,0.2)" stroke-width="1" />
+                <polygon points="0,-36 31,-18 31,18 0,36 -31,18 -31,-18" fill="none" stroke="rgba(148,163,184,0.15)" stroke-width="1" />
+                <polygon points="0,-18 15,-9 15,9 0,18 -15,9 -15,-9" fill="none" stroke="rgba(148,163,184,0.1)" stroke-width="1" />
+                <line x1="0" y1="0" x2="0" y2="-90" stroke="rgba(148,163,184,0.35)" />
+                <line x1="0" y1="0" x2="78" y2="-45" stroke="rgba(148,163,184,0.35)" />
+                <line x1="0" y1="0" x2="78" y2="45" stroke="rgba(148,163,184,0.35)" />
+                <line x1="0" y1="0" x2="0" y2="90" stroke="rgba(148,163,184,0.35)" />
+                <line x1="0" y1="0" x2="-78" y2="45" stroke="rgba(148,163,184,0.35)" />
+                <line x1="0" y1="0" x2="-78" y2="-45" stroke="rgba(148,163,184,0.35)" />
+                <polygon points="0,-54 62.4,-36 54.6,31.5 0,54 -62.4,36 -23.4,-13.5" fill="url(#radarGradient)" opacity="0.65" />
+                <circle cx="0" cy="0" r="2" fill="#38bdf8" />
+              </g>
+              <text x="160" y="30" text-anchor="middle" fill="#94a3b8" font-size="10">Coding</text>
+              <text x="260" y="90" text-anchor="start" fill="#94a3b8" font-size="10">Problem Solving</text>
+              <text x="260" y="230" text-anchor="start" fill="#94a3b8" font-size="10">Learning Agility</text>
+              <text x="160" y="295" text-anchor="middle" fill="#94a3b8" font-size="10">UX/Design</text>
+              <text x="60" y="230" text-anchor="end" fill="#94a3b8" font-size="10">Communication</text>
+              <text x="60" y="90" text-anchor="end" fill="#94a3b8" font-size="10">Version Control</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container reveal">
+        <h2>About Me</h2>
+        <p>Hi, I’m Hugo. I am a software engineering student at IVE, transitioning from a background in mathematics education to the world of software development.</p>
+        <p>Before diving into coding, I spent four years as a Math Tutor at a specialized tutoring center. This experience honed my ability to simplify complex logical concepts and communicate them clearly—a skill I now apply to writing clean, maintainable code.</p>
+        <p>Beyond the Code: I’m a passionate board game and card game enthusiast. I love the strategic thinking, risk management, and social dynamics involved in these games. Whether I'm tackling a challenging programming bug or strategizing my next move in a card game, I approach problems with the same analytical mindset and enthusiasm.</p>
+        <p>I’m now looking to leverage my analytical foundation and passion for logic to build impactful software solutions.</p>
+        <div class="about-banner">
+          <img src="images/Run.png" alt="About banner image">
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container reveal">
+        <h2>Skills</h2>
+        <p>I combine logical thinking, design sense, and communication skills to build high-quality software solutions.</p>
+        <div class="skill-menu">
+          <div class="skill-item">
+            <span class="skill-name">Java</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Competent</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Python</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Competent</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Database & Data</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Linux</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Competent</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">C#</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Backend Development</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Databases</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Network Fundamentals</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Competent</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Deployment & Hosting</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">CI/CD & Automation</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Familiar</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">UX / UI Design</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Proficient</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Microsoft Office Skills</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Proficient</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Problem Solver with AI-Assisted Workflow</span>
+            <span class="skill-separator"></span>
+            <span class="skill-status">Proficient</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="container reveal">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <a href="picarx.html" class="project-card project-link">
+            <h3>Picar-X</h3>
+            <p>A project focused on the Picar-X platform, showcasing embedded system integration and intelligent control features.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section">
+      <div class="container reveal">
+        <h2>Resume</h2>
+        <p>Download my latest CV and transcript.</p>
+        <div class="resume-actions">
+          <a href="Resume/IPKANYIN_CV.pdf" class="button" download>Download CV</a>
+          <a href="Resume/IPKANYIN_transcript.pdf" class="button button-secondary" download>Download Transcript</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-inner reveal">
+        <div class="contact-card">
+          <h2>Contact</h2>
+          <p>Feel free to reach out for interview opportunities.</p>
+          <p><strong>Email:</strong> <a href="mailto:hugoyinnnn@gmail.com">hugoyinnnn@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+85251350814">+852 5135 0814</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hugo. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

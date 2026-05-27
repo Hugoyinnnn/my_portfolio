@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Picar-X final year project: autonomous navigation, intelligent recognition, remote control, and cargo handling.">
+  <title>Picar-X Project | Hugo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">My Portfolio</a>
+      <nav class="site-nav">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About Me</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#resume">Resume</a>
+        <a href="index.html#contact">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section project-detail-section">
+      <div class="container reveal">
+        <p class="hero-tag">Final Year Project (ITP4116M)</p>
+        <h1 class="project-title">Picar-X Autonomous Logistics Assistant</h1>
+        <p class="project-subtitle">A smart indoor vehicle prototype that combines autonomous navigation, AI recognition, remote monitoring, and cargo handling.</p>
+
+        <div class="project-detail-card">
+          <h3>Project Background</h3>
+          <p>Traditional logistics operations rely heavily on manual driving, which can introduce human error, fatigue-related risks, and high labor cost. Our project explores how a low-cost autonomous vehicle can improve safety and efficiency for last-mile delivery scenarios.</p>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Project Objective</h3>
+          <ul>
+            <li>Design and validate an autonomous vehicle system on the PiCar-X platform.</li>
+            <li>Achieve robust indoor navigation in a controlled environment.</li>
+            <li>Reduce manual workload while improving operational safety.</li>
+            <li>Demonstrate a full-cycle mini delivery process with cargo loading support.</li>
+          </ul>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Core Functionalities</h3>
+          <div class="project-feature-grid">
+            <a class="project-card feature-link" href="#video-auto-navigation">
+              <h4>Auto Navigation</h4>
+              <p>Line tracking, obstacle avoidance, and cliff detection to move safely and continuously.</p>
+            </a>
+            <a class="project-card feature-link" href="#video-intelligent-recognition">
+              <h4>Intelligent Recognition</h4>
+              <p>Color detection, face detection, and voice commands for accessibility and secure interaction.</p>
+            </a>
+            <a class="project-card feature-link" href="#video-remote-control">
+              <h4>Remote Interface & Control</h4>
+              <p>Web dashboard and mobile app for real-time monitoring, manual control, and live stream.</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Technical Scope</h3>
+          <ul>
+            <li>Sensor integration: grayscale, ultrasonic, camera.</li>
+            <li>Autonomous logic: path following, safety stop, and avoidance decisions.</li>
+            <li>Human interface: web/mobile controls and voice interactions.</li>
+            <li>Software engineering artifacts: use case, class diagram, ER diagram, and project planning.</li>
+          </ul>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Challenges and Lessons Learned</h3>
+          <ul>
+            <li>Early debugging was difficult because issues could come from either code or hardware.</li>
+            <li>Reliability depended on wiring quality, calibration, motor balance, and power conditions.</li>
+            <li>Environmental factors (lighting and surrounding layout) affected detection accuracy.</li>
+            <li>Battery capacity limited runtime to around 4-6 hours per cycle.</li>
+          </ul>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Project Outcome</h3>
+          <p>This project proved a practical and low-cost indoor autonomous delivery prototype. While partially limited by hardware constraints, it successfully integrated software engineering and AI concepts into a usable system with navigation, recognition, remote control, and cargo handling capability.</p>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Demo Interfaces</h3>
+          <p>Presentation includes customer login page, staff login page, and mobile app control as part of the user-facing workflow.</p>
+        </div>
+
+        <div class="project-detail-card">
+          <h3>Demo Videos</h3>
+          <p>Click a functionality card above to jump to and play its demo video.</p>
+          <div class="video-demo-list">
+            <article class="video-demo-item" id="video-auto-navigation">
+              <h4>Line-Tracking_Auto_Navigation.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Line-Tracking_Auto_Navigation.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Obstacle_Detection.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Obstacle_Detection.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Cliff_Detection.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Cliff_Detection.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </article>
+
+            <article class="video-demo-item" id="video-intelligent-recognition">
+              <h4>Human_Face_Detection.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Human_Face_Detection.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Colour_Detection.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Colour_Detection.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Voice_Command.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Voice_Command.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </article>
+
+            <article class="video-demo-item" id="video-remote-control">
+              <h4>Keyboard_Control.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Keyboard_Control.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Text_To_Speech Function.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Text_To_Speech Function.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <h4>Mobile_Application_Control.mp4</h4>
+              <video controls preload="metadata">
+                <source src="video/Mobile_Application_Control.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </article>
+
+          </div>
+        </div>
+        <a href="index.html#projects" class="button">Back to Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hugo. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
